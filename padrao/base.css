@@ -1,0 +1,48 @@
+/* Padrão visual WBarreto: fonte, cores, barra do topo, ajustes de leitura e rodapé.
+   Usado pela home e por todos os cursos (mesmo endereço). Todas as classes começam com wb-. */
+@font-face { font-family: "Source Sans 3"; src: url(fontes/source-sans-3-latin-wght-normal.woff2) format("woff2"); font-weight: 200 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Source Sans 3"; src: url(fontes/source-sans-3-latin-wght-italic.woff2) format("woff2"); font-weight: 200 900; font-style: italic; font-display: swap; }
+
+:root {
+  --wb-fonte: "Source Sans 3", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  --wb-fundo: #f7f8fa; --wb-cartao: #fff; --wb-tinta: #18202c; --wb-suave: #4e596a; --wb-linha: #d9dfe8;
+  --wb-link: #1557b3; --wb-ok: #1a7a42; --wb-erro: #b3261e; --wb-aviso: #fff6dc; --wb-aviso-linha: #e6cd8a; --wb-trilho: #dde3ec;
+  /* cor do curso: troque com data-curso no <html> */
+  --wb-curso: #101a2e; --wb-botao: #1d62c9; --wb-botao-forte: #154c9f;
+  color-scheme: light;
+}
+:root[data-curso=planilhas] { --wb-curso: #0f5c33; }
+:root[data-curso=textos] { --wb-curso: #174a9c; }
+:root[data-curso=logica] { --wb-curso: #8f3a14; }
+:root[data-curso=digital] { --wb-curso: #0e5566; }
+:root[data-tema=escuro] {
+  --wb-fundo: #12161d; --wb-cartao: #1b212b; --wb-tinta: #e6e9ef; --wb-suave: #a9b3c3; --wb-linha: #323b49;
+  --wb-link: #8dbbff; --wb-ok: #6fd397; --wb-erro: #ff958a; --wb-aviso: #2c2716; --wb-aviso-linha: #5f5226; --wb-trilho: #364051;
+  --wb-botao: #2f6fd0; --wb-botao-forte: #4a86e0; color-scheme: dark;
+}
+/* tamanho da letra: tudo é medido em rem, então basta mudar a base */
+:root[data-letra="1"] { font-size: 112.5%; }
+:root[data-letra="2"] { font-size: 125%; }
+
+.wb-top { background: var(--wb-curso); color: #fff; font: 1rem/1.4 var(--wb-fonte); padding: 0 max(16px, env(safe-area-inset-right, 0px)) 0 max(16px, env(safe-area-inset-left, 0px)); padding-top: env(safe-area-inset-top, 0px); }
+.wb-top-in { max-width: 1120px; min-height: 60px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 18px; }
+.wb-top a { color: #fff; text-decoration: none; }
+.wb-top .wb-marca { display: block; line-height: 0; }
+.wb-top .wb-marca img { height: 32px; width: auto; display: block; }
+.wb-volta { font-size: .95rem; padding: 10px 0; }
+.wb-volta:hover { text-decoration: underline; text-underline-offset: 3px; }
+.wb-ajustes { margin-left: auto; display: flex; gap: 6px; }
+.wb-ajustes button { min-width: 40px; height: 40px; padding: 0 10px; border: 1px solid rgba(255,255,255,.38); border-radius: 8px; background: none; color: #fff; font: 600 15px/1 var(--wb-fonte); cursor: pointer; }
+.wb-ajustes button:hover:not(:disabled) { background: rgba(255,255,255,.14); }
+.wb-ajustes button:disabled { opacity: .45; cursor: default; }
+.wb-top a:focus-visible, .wb-top button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+
+.wb-rodape { border-top: 1px solid var(--wb-linha); background: var(--wb-cartao); color: var(--wb-suave); font: .9rem/1.6 var(--wb-fonte); padding: 28px max(16px, env(safe-area-inset-left, 0px)) 36px; }
+.wb-rodape-in { max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; }
+.wb-rodape a { color: var(--wb-link); }
+.wb-rodape p { margin: 0; }
+.wb-rodape .wb-aviso-legal { flex-basis: 100%; margin-top: 8px; font-size: .82rem; }
+.wb-zap { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; vertical-align: bottom; }
+.wb-zap img { width: 1.25em; height: 1.25em; }
+@media (max-width: 520px) { .wb-top-in { gap: 0 10px; } .wb-top .wb-marca img { height: 26px; } .wb-volta { font-size: .9rem; } .wb-ajustes { gap: 4px; } .wb-ajustes button { min-width: 34px; padding: 0 6px; font-size: 14px; } }
+@media print { .wb-ajustes, .wb-volta { display: none; } }
