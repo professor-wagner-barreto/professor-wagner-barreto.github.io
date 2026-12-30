@@ -32,7 +32,7 @@
     document.head.append(s);
   };
   const link = (id) => `<a href="${ENDERECO.replace('{curso}', encodeURIComponent(CURSOS[id])).replace(/"/g, '&quot;')}" target="_blank" rel="noopener" data-wbfb="${id}">Dar minha opinião</a>`;
-  const TEXTO = 'São 5 perguntas rápidas, sem nome e sem e-mail. Abre em outra aba.';
+  const TEXTO = 'São 4 perguntas rápidas, sem nome e sem e-mail. Abre em outra aba.';
 
   document.addEventListener('click', (e) => {
     const a = e.target.closest && e.target.closest('[data-wbfb]');
