@@ -20,3 +20,11 @@ Usado pela home e por todos os cursos, pelo endereço `/padrao/`:
 - `fontes/`: Source Sans 3, licença SIL OFL 1.1.
 
 Ao mudar um desses arquivos, suba o `?v=` nas páginas que o usam. Curso novo: criar a cor em `base.css` e a ilustração em `padrao/<curso>.svg`.
+
+## Piloto para instituições
+
+- `instituicoes/`: proposta do piloto gratuito. Impressa, cabe em uma folha A4.
+- `avaliacao/`: teste de antes e depois. O aluno responde 10 perguntas e recebe um código de 6 caracteres, sem nome.
+- `avaliacao/turma/`: o instrutor junta os códigos e vê o relatório. Tudo fica no navegador dele. `?exemplo=1` mostra dados inventados.
+- `avaliacao/perguntas.js`: as perguntas, em duas versões por assunto. Mudar a ordem invalida os códigos já entregues.
+- As três páginas abrem só por link (`noindex`, sem cartão na página inicial).

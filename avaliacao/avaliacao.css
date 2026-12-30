@@ -1,0 +1,74 @@
+/* Teste de antes e depois, relatório da turma e página do piloto. Usa as cores de /padrao/base.css. */
+main { padding-top: 32px; }
+.estreita { max-width: 720px; margin: 0 auto; }
+h1 { font-size: clamp(1.7rem, 4vw, 2.3rem); }
+.sub { margin-top: 8px; max-width: 70ch; color: var(--wb-suave); }
+[hidden] { display: none !important; }
+label { display: block; margin-top: 14px; font-weight: 600; }
+input, select, textarea { display: block; width: 100%; min-height: 46px; margin-top: 4px; padding: 8px 12px; border: 1px solid var(--wb-suave); border-radius: 8px; background: var(--wb-cartao); color: var(--wb-tinta); font: 400 1.0625rem/1.4 var(--wb-fonte); }
+textarea { font-family: Consolas, "Courier New", monospace; letter-spacing: .06em; resize: vertical; }
+.bt.claro { background: none; color: var(--wb-link); border: 1px solid var(--wb-link); }
+.bt.claro:hover { background: var(--wb-cartao); text-decoration: underline; }
+.bt:disabled { opacity: .5; cursor: default; }
+.acoes { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+.miudo { margin-top: 12px; font-size: .95rem; color: var(--wb-suave); }
+.erro { margin-top: 12px; color: var(--wb-erro); font-weight: 600; }
+
+/* teste */
+.passo { color: var(--wb-suave); }
+.barra { height: 8px; margin: 8px 0 28px; border-radius: 4px; background: var(--wb-trilho); overflow: hidden; }
+.barra i { display: block; height: 100%; background: var(--wb-botao); }
+fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
+legend { padding: 0; font-size: 1.35rem; font-weight: 700; line-height: 1.3; }
+.op { display: flex; align-items: flex-start; gap: 12px; margin-top: 10px; padding: 12px 16px; border: 1px solid var(--wb-linha); border-radius: 10px; background: var(--wb-cartao); font-weight: 400; cursor: pointer; }
+.op:hover { border-color: var(--wb-botao); }
+.op:has(input:checked) { border-color: var(--wb-botao); box-shadow: inset 0 0 0 1px var(--wb-botao); }
+.op input { flex: none; width: 20px; min-height: 20px; height: 20px; margin: 4px 0 0; padding: 0; accent-color: var(--wb-botao); }
+.op.naosei { background: none; color: var(--wb-suave); }
+.mini { margin: 16px 0 6px; border-collapse: collapse; background: var(--wb-cartao); }
+.mini th, .mini td { padding: 5px 16px; border: 1px solid var(--wb-linha); text-align: left; }
+.mini th { background: var(--wb-trilho); font-weight: 600; text-align: center; }
+.mini td.num { text-align: right; }
+.codigo { display: block; margin: 20px 0; padding: 20px; border: 2px solid var(--wb-botao); border-radius: 12px; background: var(--wb-cartao); text-align: center; font: 700 clamp(2.2rem, 11vw, 3.4rem)/1.1 Consolas, "Courier New", monospace; letter-spacing: .08em; }
+
+/* turma */
+.dupla { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 0 48px; }
+main .bloco { margin-top: 36px; }
+.linha { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 0 16px; }
+.endereco { margin-top: 14px; } .endereco b, .endereco a { display: block; overflow-wrap: anywhere; } .endereco .bt { margin-top: 6px; min-height: 40px; padding: 6px 16px; }
+#conferencia ul { margin-top: 10px; padding-left: 1.2em; }
+#relatorio { margin-top: 48px; padding-top: 28px; border-top: 3px solid var(--wb-tinta); }
+.numeros { display: flex; flex-wrap: wrap; gap: 12px 48px; margin: 20px 0 0; }
+.numeros div { display: flex; flex-direction: column-reverse; } .numeros dt { color: var(--wb-suave); } .numeros dd { margin: 0; font-size: 2.3rem; font-weight: 700; line-height: 1.1; }
+h3.rot { margin-top: 32px; font-size: 1.2rem; }
+.hab { display: grid; grid-template-columns: 13rem minmax(0, 1fr); align-items: center; gap: 4px 20px; padding: 12px 0; border-top: 1px solid var(--wb-linha); }
+.hab:first-of-type { border-top: 0; }
+.par { display: grid; grid-template-columns: 4rem minmax(0, 1fr) 3.4rem; align-items: center; gap: 4px 10px; font-size: .95rem; }
+.par i { display: block; height: 14px; border-radius: 3px; background: var(--wb-trilho); overflow: hidden; } .par i::before { content: ""; display: block; height: 100%; width: var(--p); background: #8a94a5; } .par i.dep::before { background: var(--wb-ok); }
+.par span:nth-child(3n) { text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; }
+.alunos { width: 100%; max-width: 560px; margin-top: 10px; border-collapse: collapse; background: var(--wb-cartao); }
+.alunos th, .alunos td { padding: 7px 14px; border: 1px solid var(--wb-linha); text-align: right; font-variant-numeric: tabular-nums; } .alunos th { font-weight: 600; }
+.caixa { display: flex; align-items: center; gap: 10px; font-weight: 400; } .caixa input { width: 20px; min-height: 20px; height: 20px; margin: 0; }
+
+/* proposta */
+.p-abre h1 { max-width: 24ch; font-size: clamp(2rem, 5vw, 3rem); }
+.p-abre > p:not(.acoes) { margin-top: 14px; max-width: 60ch; font-size: 1.2rem; color: var(--wb-suave); }
+.proposta section ul:not(.cursos) { margin-top: 10px; padding-left: 1.15em; } .proposta li { margin-top: 6px; }
+.cursos { list-style: none; margin-top: 18px; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr)); gap: 24px; }
+.cursos li { padding-top: 12px; border-top: 5px solid var(--cor); } .cursos b, .passos b { display: block; font-size: 1.15rem; }
+.passos { margin-top: 18px; padding: 0; list-style: none; counter-reset: p; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 185px), 1fr)); gap: 20px 24px; }
+.passos li { counter-increment: p; } .passos li::before { content: counter(p); display: block; font-size: 1.7rem; font-weight: 700; color: var(--wb-link); line-height: 1.2; }
+
+@media (max-width: 620px) { .hab { grid-template-columns: minmax(0, 1fr); } }
+@media print {
+  @page { size: A4; margin: 11mm 13mm; }
+  :root { font-size: 10.5px !important; --wb-fundo: #fff; --wb-cartao: #fff; --wb-tinta: #18202c; --wb-suave: #4e596a; --wb-linha: #d9dfe8; --wb-link: #1557b3; --wb-ok: #1a7a42; }
+  * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .so-tela, .nao-imprime { display: none !important; }
+  main { padding: 14px 0 0; } main section, #relatorio { margin-top: 18px; padding-top: 0; border-top: 0; }
+  .wb-top { padding: 0 14px; } .wb-rodape { padding: 12px 0 0; margin-top: 16px; }
+  .p-abre h1 { max-width: none; font-size: 2.1rem; } .p-abre > p:not(.acoes) { margin-top: 6px; max-width: none; } main section > h2 + p { max-width: none; }
+  .proposta section { margin-top: 13px; } .proposta li { margin-top: 3px; } .proposta .cursos, .proposta .passos { margin-top: 8px; } .proposta a { color: inherit; text-decoration: none; }
+  .cursos { grid-template-columns: repeat(4, 1fr); gap: 14px; } .passos { grid-template-columns: repeat(5, 1fr); gap: 14px; } .proposta .dupla { grid-template-columns: 1fr 1fr; gap: 0 28px; }
+  .hab, .alunos tr { break-inside: avoid; }
+}
