@@ -3,7 +3,7 @@
    Vazio: nenhum convite aparece em curso nenhum. */
 (function () {
   'use strict';
-  const ENDERECO = '';
+  const ENDERECO = 'https://docs.google.com/forms/d/e/1FAIpQLSeQw7-66mIbXt4CfvrY4Gt22QGgi2hKqs_HlYNftJw6uUltkw/viewform?usp=pp_url&entry.381081280={curso}';
   // Iguais às opções da pergunta "Qual curso você fez?" do formulário
   const CURSOS = {
     'planilhas-1': 'Planilhas (Excel) - Aula 1',
