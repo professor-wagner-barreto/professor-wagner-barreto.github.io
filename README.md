@@ -4,6 +4,7 @@ Página inicial publicada em https://professor-wagner-barreto.github.io/ (GitHub
 Cada curso ou atividade fica em um repositório próprio da organização, servido em uma subpasta:
 
 - Planilhas: /excel/ (repo `excel`)
+- Inclusão Digital: /inclusao-digital/ (repo `inclusao-digital`)
 - Atividade de Raciocínio Lógico (jogo): /raciocinio-logico/ (repo `raciocinio-logico`)
 
 Para incluir um novo curso ou atividade, crie o repositório, ative o Pages e acrescente um cartão em `index.html`.
