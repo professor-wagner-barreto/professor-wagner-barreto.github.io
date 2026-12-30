@@ -10,7 +10,7 @@
     'planilhas-2': 'Planilhas (Excel) - Aula 2',
     'textos-1': 'Edição de Textos (Word) - Aula 1',
     'textos-2': 'Edição de Textos (Word) - Aula 2',
-    'digital-5': 'Inclusão Digital',
+    'digital-8': 'Inclusão Digital',
   };
   const CHAVE = 'wb-feedback';
   const respondeu = (id) => { try { return !!JSON.parse(localStorage.getItem(CHAVE) || '{}')[id]; } catch (e) { return false; } };
