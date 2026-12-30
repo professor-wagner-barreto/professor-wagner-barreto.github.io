@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Relatório da turma · WBarreto</title>
+<meta name="description" content="Relatório de antes e depois do curso, para o instrutor.">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/padrao/base.css?v=1">
+<link rel="stylesheet" href="/padrao/pagina.css?v=1">
+<link rel="stylesheet" href="/avaliacao/avaliacao.css?v=1">
+<script src="/padrao/padrao.js?v=1"></script>
+</head>
+<body>
+<header class="wb-top"><div class="wb-top-in">
+  <a class="wb-marca" href="/"><img src="/img/logo-wbarreto-branco.svg" alt="WBarreto · Prof. Wagner Barreto"></a>
+  <a class="wb-volta" href="/instituicoes/">← Piloto para instituições</a>
+  <div class="wb-ajustes" data-ajustes></div>
+</div></header>
+<main><div class="larg">
+  <div class="so-tela">
+  <h1>Relatório da turma</h1>
+  <p class="sub">Junte aqui os códigos do teste de antes e depois. O relatório é montado neste navegador e nada é enviado pela internet.</p>
+  <div id="aviso-exemplo" class="nota" hidden><strong>Você está vendo um exemplo com dados inventados.</strong> <a href="/avaliacao/turma/">Abrir um relatório vazio</a></div>
+  <div class="dupla">
+    <section class="bloco" aria-labelledby="t1">
+      <h2 id="t1">1. A turma</h2>
+      <label>Turma aberta <select id="turmas"></select></label>
+      <div class="linha"><label>Instituição <input id="inst" maxlength="80" autocomplete="organization"></label>
+      <label>Nome da turma <input id="nome" maxlength="60" autocomplete="off"></label></div>
+      <label>Curso <select id="curso"></select></label>
+      <p class="acoes"><button class="bt claro" id="nova" type="button">Nova turma</button> <button class="bt claro" id="apagar" type="button">Apagar esta turma</button></p>
+      <p id="confirma" class="nota" hidden>Os códigos desta turma serão apagados deste computador. <button class="bt" id="apagar-sim" type="button">Apagar</button> <button class="bt claro" id="apagar-nao" type="button">Cancelar</button></p>
+    </section>
+    <section class="bloco" aria-labelledby="t2">
+      <h2 id="t2">2. O teste</h2>
+      <p>Dê a cada aluno um número de 1 a 99 e anote em uma lista sua. O número deve ser o mesmo antes e depois.</p>
+      <p class="endereco"><b>Antes do curso</b> <a id="l-antes" target="_blank" rel="noopener"></a> <button class="bt claro" type="button" data-copia="l-antes">Copiar</button></p>
+      <p class="endereco"><b>Depois do curso</b> <a id="l-depois" target="_blank" rel="noopener"></a> <button class="bt claro" type="button" data-copia="l-depois">Copiar</button></p>
+    </section>
+  </div>
+  <section class="bloco" aria-labelledby="t3">
+    <h2 id="t3">3. Os códigos</h2>
+    <label for="codigos">Digite ou cole os códigos da turma, de antes e de depois, um por linha</label>
+    <textarea id="codigos" rows="7" spellcheck="false" autocapitalize="characters" autocomplete="off"></textarea>
+    <div id="conferencia" aria-live="polite"></div>
+    <p class="acoes"><button class="bt claro" type="button" data-copia="codigos">Copiar todos os códigos</button></p>
+    <p class="miudo">Os códigos ficam salvos só neste navegador. Guarde uma cópia em outro lugar, porque limpar o histórico apaga tudo.</p>
+  </section>
+  </div>
+  <section id="relatorio" aria-live="polite"></section>
+</div></main>
+<footer class="wb-rodape"><div class="wb-rodape-in">
+  <p>WBarreto<br>Prof. Wagner Barreto, mestre em Propriedade Intelectual e Transferência de Tecnologia para a Inovação</p>
+  <p>Dúvidas? Fale com o professor: <a class="wb-zap" href="https://wa.me/5544999782969" target="_blank" rel="noopener" title="Conversar no WhatsApp" aria-label="Conversar no WhatsApp: (44) 99978-2969"><img src="/padrao/whatsapp.svg" alt="">(44) 99978-2969</a></p>
+  <p class="wb-aviso-legal">Site independente, sem vínculo com a Microsoft ou o Google. Excel, Word e Microsoft são marcas da Microsoft; Google Planilhas e Google Docs são marcas do Google.</p>
+</div></footer>
+<script src="/avaliacao/perguntas.js?v=1"></script>
+<script src="/avaliacao/codigo.js?v=1"></script>
+<script src="/avaliacao/turma/turma.js?v=1"></script>
+</body>
+</html>
